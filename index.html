@@ -1,1 +1,212 @@
-<!DOCTYPE html>\n<html>\n<head>\n    <title>Index Page</title>\n</head>\n<body>\n    <h1>Welcome to the Website</h1>\n    <p>This is the index page.</p>\n</body>\n</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-Edits</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+z-index:1000;
+border-bottom:2px solid red;
+}
+
+nav h1{
+color:red;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:red;
+}
+
+/* SECTIONS */
+section{
+padding:120px 20px;
+min-height:100vh;
+text-align:center;
+}
+
+h2{
+font-size:40px;
+margin-bottom:20px;
+color:red;
+}
+
+p{
+max-width:700px;
+margin:0 auto 20px;
+line-height:1.6;
+}
+
+/* LOGO AREA */
+.logo-container{
+position:relative;
+display:inline-block;
+margin-bottom:20px;
+}
+
+.logo-container img{
+width:250px;
+}
+
+.hat{
+position:absolute;
+top:-10px;
+left:60px;
+width:150px;
+}
+
+/* BUTTONS */
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+color:red;
+}
+
+/* VIDEO */
+iframe{
+width:90%;
+max-width:700px;
+height:400px;
+border-radius:15px;
+margin-top:20px;
+}
+
+/* CARD */
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:15px;
+max-width:600px;
+margin:20px auto;
+box-shadow:0 0 20px rgba(255,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h1>T-Edits</h1>
+<ul>
+<li><a href="#youtube">YouTube</a></li>
+<li><a href="#editing">Editing</a></li>
+<li><a href="#friends">Friends</a></li>
+</ul>
+</nav>
+
+<!-- YOUTUBE SECTION -->
+<section id="youtube">
+
+<div class="logo-container">
+<img src="logo.png" alt="T-Edits Logo">
+<img src="hat.png" class="hat" alt="Hat">
+</div>
+
+<h2>YouTube</h2>
+
+<p>
+Hi I'm T-Edits and I make VR content, edits and edit other peoples videos as a business.
+</p>
+
+<a href="https://www.youtube.com/@T-edits_vr" target="_blank" class="btn">
+Subscribe
+</a>
+
+<div>
+<iframe src="https://www.youtube.com/embed/cgsPlME6deI"
+frameborder="0"
+allowfullscreen></iframe>
+</div>
+
+</section>
+
+<!-- EDITING SECTION -->
+<section id="editing">
+
+<h2>Editing Business</h2>
+
+<div class="card">
+<p>
+Here you will find the details for the editing business.
+If you are interested please email with the button below.
+</p>
+
+<p><strong>Long Form Videos:</strong> $10</p>
+<p><strong>Shorts:</strong> $5</p>
+<p><strong>First Time Customers Get 50% Off!</strong></p>
+
+<a href="mailto:nottylerthesigma@gmail.com?subject=Editing%20Request" class="btn">
+Email
+</a>
+</div>
+
+</section>
+
+<!-- FRIENDS SECTION -->
+<section id="friends">
+
+<h2>Friends</h2>
+
+<div class="card">
+<a href="https://www.youtube.com/@AFM_vr" target="_blank" class="btn">
+AFM
+</a>
+
+<iframe src="https://www.youtube.com/embed/aANi7AhGBXI"
+frameborder="0"
+allowfullscreen></iframe>
+
+</div>
+
+</section>
+
+</body>
+</html>
